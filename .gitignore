@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+backend/best_vgg16.keras
