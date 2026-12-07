@@ -17,8 +17,8 @@ Per-class results
 VGG16 had the best overall results, with MobileNetV2 close behind and EfficientNetB0 weaker.
 
 # Screenshots
-![Home](screenshots/mri_interface.png)
-![Home](screenshots/mri_no_tumor.png)
+![Home](screenshots/mri_Interface.png)
+![Home](screenshots/mri_no-tumor.png)
 ![Home](screenshots/mri_pituitary.png)
 ![Home](screenshots/mri_meningioma.png)
 ![Home](screenshots/mri_glioma.png)
