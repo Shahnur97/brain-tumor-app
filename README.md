@@ -1,9 +1,9 @@
 # Brain Tumor Detection App
 A Flask web application that classifies brain MRI images into four classes: glioma, meningioma, pituitary tumor and no tumor. It is built on a VGG16 model trained as part of my B.Sc. final year design project at Daffodil International University.
 # Features
-  > Upload an MRI images and get predicted class
-  > VGG16 tranfer learning model, compared against MobileNetV2 and EfficientNetB0
-  > Grad-CAM visualizations of model attention
+  > Upload an MRI images and get predicted class</br>
+  > VGG16 tranfer learning model, compared against MobileNetV2 and EfficientNetB0</br>
+  > Grad-CAM visualizations of model attention</br>
 
 # Result
 Per-class results
