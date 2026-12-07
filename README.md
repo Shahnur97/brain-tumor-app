@@ -14,9 +14,15 @@ Per-class results
 | No Tumor |	0.93 |	1.00 |	0.96 |
 | Pituitary |	0.98 |	1.00 |	0.99 |
 
-
-
 VGG16 had the best overall results, with MobileNetV2 close behind and EfficientNetB0 weaker.
+
+# Screenshots
+![Home](screenshots/mri_interface.png)
+![Home](screenshots/mri_no_tumor.png)
+![Home](screenshots/mri_pituitary.png)
+![Home](screenshots/mri_meningioma.png)
+![Home](screenshots/mri_glioma.png)
+
 
 # Tech Stack
 Pyrhon, TensorFlow/Keras, Flask, Google Colab
